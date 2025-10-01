@@ -11,7 +11,7 @@ This project analyzes the relationship between trader performance on the Hyperli
 The project repository is organized as follows:
 
 ```
-ds_<your_name>/
+ds_arpan/
 │
 ├── notebook_1.ipynb            # Main Jupyter/Colab notebook with all the Python code for the analysis.
 │
